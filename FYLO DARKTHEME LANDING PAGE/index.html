@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Fylo | Dark theme landing page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header wrapper">
+    <a href="#" class="logo" aria-label="Fylo home">
+      <img src="./images/logo.svg" alt="Fylo">
+    </a>
+
+    <nav class="primary-nav">
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Team</a></li>
+        <li><a href="#">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="intro wrapper">
+      <figure class="intro__image">
+        <img src="./images/illustration-intro.png" alt="Illustration of two people organising files into a secure folder">
+      </figure>
+
+      <h1>All your files in one secure location, accessible anywhere.</h1>
+      <p>Fylo stores all your most important files in one secure location. Access them wherever you need, share and collaborate with friends family, and co-workers.</p>
+      <a href="#" class="button button--gradient">Get Started</a>
+    </section>
+
+    <section class="features wrapper" id="features">
+      <ul class="features__grid">
+        <li class="feature">
+          <img src="./images/icon-access-anywhere.svg" alt="" width="48" height="48">
+          <h3>Access your files, anywhere</h3>
+          <p>The ability to use a smartphone, tablet, or computer to access your account means your files follow you everywhere.</p>
+        </li>
+        <li class="feature">
+          <img src="./images/icon-security.svg" alt="" width="48" height="48">
+          <h3>Security you can trust</h3>
+          <p>2-factor authentication and user-controlled encryption are just a couple of the security features we allow to help secure your files.</p>
+        </li>
+        <li class="feature">
+          <img src="./images/icon-collaboration.svg" alt="" width="48" height="48">
+          <h3>Real-time collaboration</h3>
+          <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+        </li>
+        <li class="feature">
+          <img src="./images/icon-any-file.svg" alt="" width="48" height="48">
+          <h3>Store any type of file</h3>
+          <p>Whether you're sharing holidays photos or work documents, Fylo has you covered allowing for all file types to be securely stored and shared.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="productive wrapper">
+      <figure class="productive__image">
+        <img src="./images/illustration-stay-productive.png" alt="Illustration of people collaborating remotely while staying productive">
+      </figure>
+
+      <article class="productive__content">
+        <h2>Stay productive, wherever you are</h2>
+        <p>Never let location be an issue when accessing your files. Fylo has you covered for all of your file storage needs.</p>
+        <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+        <a href="#" class="link-arrow">
+          See how Fylo works
+          <img src="./images/icon-arrow.svg" alt="">
+        </a>
+      </article>
+    </section>
+
+    <section class="testimonials wrapper" id="testimonials">
+      <ul class="testimonials__grid">
+        <li>
+          <blockquote class="testimonial">
+            <p>Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+            <footer>
+              <img src="./images/profile-1.jpg" alt="" width="32" height="32" class="testimonial__avatar">
+              <cite>
+                <span class="testimonial__name">Satish Patel</span>
+                <span class="testimonial__role">Founder &amp; CEO, Huddle</span>
+              </cite>
+            </footer>
+          </blockquote>
+        </li>
+        <li>
+          <blockquote class="testimonial">
+            <p>Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+            <footer>
+              <img src="./images/profile-2.jpg" alt="" width="32" height="32" class="testimonial__avatar">
+              <cite>
+                <span class="testimonial__name">Bruce McKenzie</span>
+                <span class="testimonial__role">Founder &amp; CEO, Huddle</span>
+              </cite>
+            </footer>
+          </blockquote>
+        </li>
+        <li>
+          <blockquote class="testimonial">
+            <p>Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+            <footer>
+              <img src="./images/profile-3.jpg" alt="" width="32" height="32" class="testimonial__avatar">
+              <cite>
+                <span class="testimonial__name">Iva Boyd</span>
+                <span class="testimonial__role">Founder &amp; CEO, Huddle</span>
+              </cite>
+            </footer>
+          </blockquote>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <article class="cta__panel wrapper">
+        <h2>Get early access today</h2>
+        <p>It only takes a minute to sign up and our free starter tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
+
+        <form class="cta__form" novalidate>
+          <label for="email" class="visually-hidden">Email address</label>
+          <input type="email" id="email" name="email" placeholder="email@example.com" required>
+          <button type="submit" class="button button--gradient">Get Started For Free</button>
+          <span class="error-message" role="alert" aria-live="polite"></span>
+        </form>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="footer wrapper">
+    <a href="#" class="logo logo--footer" aria-label="Fylo home">
+      <img src="./images/logo.svg" alt="Fylo">
+    </a>
+
+    <address class="footer__contact">
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+      <ul>
+        <li>
+          <img src="./images/icon-phone.svg" alt="" width="16" height="16">
+          <a href="tel:+15431234567">+1-543-123-4567</a>
+        </li>
+        <li>
+          <img src="./images/icon-email.svg" alt="" width="16" height="16">
+          <a href="mailto:example@fylo.com">example@fylo.com</a>
+        </li>
+      </ul>
+    </address>
+
+    <nav class="footer__links footer__links--one">
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__links footer__links--two">
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <ul class="footer__social">
+      <li>
+        <a href="#" aria-label="Fylo on Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.018 3.66 9.176 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.523 1.492-3.92 3.777-3.92 1.094 0 2.238.197 2.238.197v2.46h-1.26c-1.243 0-1.63.78-1.63 1.578v1.9h2.773l-.443 2.91h-2.33V22c4.778-.764 8.438-4.922 8.438-9.94z" fill="currentColor"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="#" aria-label="Fylo on Twitter">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M22 5.92c-.77.35-1.6.58-2.46.69a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.05 4.27 4.27 0 0 0-7.29 3.9A12.13 12.13 0 0 1 2.9 4.66a4.27 4.27 0 0 0 1.32 5.7 4.25 4.25 0 0 1-1.93-.54 4.28 4.28 0 0 0 3.43 4.25 4.27 4.27 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.97A8.6 8.6 0 0 1 2 18.58a12.1 12.1 0 0 0 6.56 1.92c7.88 0 12.19-6.53 12.19-12.2 0-.18 0-.37-.01-.55A8.7 8.7 0 0 0 22 5.92z" fill="currentColor"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="#" aria-label="Fylo on Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.24 2.22.41.56.21.96.47 1.38.89.42.42.68.82.89 1.38.17.42.36 1.05.41 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.8-.41 2.22-.21.56-.47.96-.89 1.38-.42.42-.82.68-1.38.89-.42.17-1.05.36-2.22.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.24-2.22-.41a3.74 3.74 0 0 1-1.38-.89 3.74 3.74 0 0 1-.89-1.38c-.17-.42-.36-1.05-.41-2.22-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.24-1.8.41-2.22.21-.56.47-.96.89-1.38.42-.42.82-.68 1.38-.89.42-.17 1.05-.36 2.22-.41 1.27-.06 1.65-.07 4.85-.07zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.39A6.71 6.71 0 0 0 .62 4.15c-.3.76-.5 1.64-.56 2.91C0 8.34 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13.67.67 1.34 1.08 2.13 1.39.76.3 1.64.5 2.91.56C8.34 24 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.39.67-.67 1.08-1.34 1.39-2.13.3-.76.5-1.64.56-2.91.06-1.27.07-1.67.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a6.71 6.71 0 0 0-1.39-2.13A6.71 6.71 0 0 0 19.85.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-10.84a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44z" fill="currentColor"/></svg>
+        </a>
+      </li>
+    </ul>
+
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Eunice Jaja</a>.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
